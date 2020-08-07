@@ -7,5 +7,5 @@
 | Generate and print | perl -le 'print a..z' <br/> perl -le 'print "a"x50' |
 | Conversion & Substitution | perl -pe 's/foo/bar/' <br/> #upper case <br/> perl -nle 'print uc' <br/> #strip leading whitespaces <br/> perl -ple 's/^\s+//' |
 | Selective printing | perl -ne 'print if 1..10' <br/> perl -ne '!/regex/ && print <br/> #First Field of every word <br/> perl -alne 'print $F[0]' |
-|Handy Regex | #check if a word appears twice in the string <br/> /(word).*\1/ <br/> #increase all numbers by 1 in the string <br/> $str =~ s/(\d+)/$1+1/ge |
+|Handy Regex | #check if a word appears twice in the string <br/> /(word).*\1/ <br/> #increase all numbers by 1 in the string <br/> $str =~ s/(\d+)/$1+1/ge <br/> #Extract all matches <br/> @matches = $text =~ /regex/g; |
 | Module Version | perl -MModule -le 'print $Module::VERSION' | 
