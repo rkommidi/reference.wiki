@@ -14,8 +14,8 @@
 * Cloud
     * AWS
       * S3
-    * Microsoft
-    * Google
+    * Azure
+    * GCP
 * Platforms
     * [Unix][unix]
     * [Windows][windows]
