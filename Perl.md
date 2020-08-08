@@ -1,3 +1,11 @@
+
+### Remove blank lines
+
+```perl
+perl -pe 's//\n/'
+perl -lne 'print if length' 
+```
+
 | Task | One Liner |
 | ----- | ------- |
 | Remove blank lines | perl -pe 's//\n/' <br/> perl -lne 'print if length'  |
