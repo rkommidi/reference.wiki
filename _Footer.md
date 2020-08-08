@@ -1,1 +1,1 @@
-(r) Raghavender Kommidi
+@ Raghavender Kommidi
