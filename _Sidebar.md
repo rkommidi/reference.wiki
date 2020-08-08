@@ -5,8 +5,12 @@
     * [Korn Shell][ksh]
     * [Python][python]
 * DevOps
-    * [Ansible][ansible]
-    * [Jenkins][jenkins]
+    * CI
+      * [Jenkins][jenkins]
+      * Bamboo
+      * Travis CI
+    * CM
+      * [Ansible][ansible]
 * Cloud
     * AWS
     * Microsoft
@@ -26,6 +30,9 @@
     * [Nginx][nginx]
 * Database
     * [SQLite][sqlite]
+    * MySQL
+    * Oracle
+    * Teradata
 
 [home]: https://github.com/rkommidi/reference/wiki
 [ansible]: https://github.com/rkommidi/reference/wiki/Ansible
