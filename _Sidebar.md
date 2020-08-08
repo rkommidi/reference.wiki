@@ -1,10 +1,16 @@
-# My Menu
+# Reference Menu
 * [Home][home]
 * Scripting
     * [Perl][perl]
     * [Korn Shell][ksh]
     * [Python][python]
-* [Ansible][ansible]
+* DevOps
+    * [Ansible][ansible]
+    * [Jenkins][jenkins]
+* Cloud
+    * AWS
+    * Microsoft
+    * Google
 * Platforms
     * [Unix][unix]
     * [Windows][windows]
@@ -34,3 +40,4 @@
 [docker]: https://github.com/rkommidi/reference/wiki/Docker
 [buildah]: https://github.com/rkommidi/reference/wiki/Buildah-Podman
 [nginx]: https://github.com/rkommidi/reference/wiki/Nginx
+[jenkins]: https://github.com/rkommidi/reference/wiki/Jenkins
