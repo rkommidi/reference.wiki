@@ -16,6 +16,8 @@
 * Developer Tools
     * [Tmux][tmux]
     * [Vim][vim]
+* Web
+    * [Nginx][nginx]
 * Database
     * [SQLite][sqlite]
 
@@ -31,3 +33,4 @@
 [sqlite]: https://github.com/rkommidi/reference/wiki/sqlite
 [docker]: https://github.com/rkommidi/reference/wiki/Docker
 [buildah]: https://github.com/rkommidi/reference/wiki/Buildah-Podman
+[nginx]: https://github.com/rkommidi/reference/wiki/Nginx
