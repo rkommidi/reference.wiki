@@ -50,7 +50,7 @@ htop
 ps -ef  
 lsof 
 lsof | grep <PID> 
-lsof -i :<PROT_NUM>
+lsof -i :<PORT_NUM>
 ```
 
 ### VM or Physical 
