@@ -27,6 +27,7 @@
 * Developer Tools
     * [Tmux][tmux]
     * [Vim][vim]
+    * [Git][git]
 * Web
     * [Nginx][nginx]
 * Database
@@ -49,3 +50,4 @@
 [buildah]: https://github.com/rkommidi/reference/wiki/Buildah-Podman
 [nginx]: https://github.com/rkommidi/reference/wiki/Nginx
 [jenkins]: https://github.com/rkommidi/reference/wiki/Jenkins
+[git]: https://github.com/rkommidi/reference/wiki/Git
