@@ -1,2 +1,2 @@
 
-[@Raghavender Kommidi](<raghav0401@gmail.com>)
+[@Raghavender Kommidi](emailto:raghav0401@gmail.com)
