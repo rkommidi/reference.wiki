@@ -13,6 +13,7 @@
       * [Ansible][ansible]
 * Cloud
     * AWS
+      * S3
     * Microsoft
     * Google
 * Platforms
