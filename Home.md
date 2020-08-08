@@ -1,4 +1,5 @@
-[Unix](https://github.com/rkommidi/reference/wiki/Unix) <br/>
-[Ansible](https://github.com/rkommidi/reference/wiki/Ansible) <br/>
-[Perl](https://github.com/rkommidi/reference/wiki/Perl) <br/>
-[Tmux](https://github.com/rkommidi/reference/wiki/Tmux) <br/>
+* [Unix](https://github.com/rkommidi/reference/wiki/Unix)
+* [Ansible](https://github.com/rkommidi/reference/wiki/Ansible) 
+* [Perl](https://github.com/rkommidi/reference/wiki/Perl)
+* [Python](https://github.com/rkommidi/reference/wiki/Python)
+* [Tmux](https://github.com/rkommidi/reference/wiki/Tmux)
