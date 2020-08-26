@@ -121,6 +121,21 @@ server {
 * Compress Data (save network bandwidth)
 * Only 1 backend server
 
+conf.d/upstream.conf
+```c
+upstream app_server_7001 {
+  server upstream_server_name:7001;
+}
+
+server {
+  listen 80;
+  location /proxy {
+    #trailing slash is key
+    proxy_pass http://app_server_7001/;
+  }
+}
+```
+
 ### Load Balancer
 * Offers same capabilities as Reverse Proxy but instead of only connecting to one server on backend, Load Balancer connects to multiple servers
 * Enable session persistance ( when client need the same server to accept and respond to all of their requests)
