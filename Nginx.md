@@ -121,7 +121,7 @@ server {
 * Compress Data (save network bandwidth)
 * Only 1 backend server
 
-conf.d/upstream.conf
+##### conf.d/myreverseproxy.conf
 ```c
 upstream app_server_7001 {
   server upstream_server_name:7001;
@@ -140,6 +140,29 @@ server {
 * Offers same capabilities as Reverse Proxy but instead of only connecting to one server on backend, Load Balancer connects to multiple servers
 * Enable session persistance ( when client need the same server to accept and respond to all of their requests)
 
+#### Directives
+| Method | Directive | Application |
+|--------|:----------:|-------------|
+| Round Robin(default) | - | Upsteam servers connected 1 at a time |
+| Least Connection | least_conn | Upsteam server with least connections |
+| IP Hash |  ip_has | session persistance. Connection is made based on the client IP address |
+| (All) | weight | upsteam server with higher weight is favoured |
+
+##### conf.d/myroundrobin.conf
+```c
+upstream roundrobin {
+  server upstream_server_name1:7001;
+  server upstream_server_name2:7001;
+  server upstream_server_name3:7001;
+}
+
+server {
+  listen 80;
+  location /roundrobin {
+    proxy_pass http://roundrobin/;
+  }
+}
+```
 
 ### Compare to Apache
 | Apache   |      Nginx      | 
