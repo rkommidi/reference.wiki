@@ -38,10 +38,10 @@ http {
 }
 ...
 
-access_log /var/log/nginx/access.log
-error_log /var/log/nginx/error.log
+access_log /var/log/nginx/access.log;
+error_log /var/log/nginx/error.log;
 ...
-include /etc/nginx/conf.d/*.conf
+include /etc/nginx/conf.d/*.conf;
 include /etc/nginx/sites-enabled/*;
 ```
 
