@@ -70,7 +70,7 @@ htpasswd -D /etc/nginx/passwords user2    # To delete
 chown www-data /etc/nginx/passwords
 chmod 600 /etc/nginx/passwords
 ```
-#### site.conf
+#### mysite.local.conf
 
 ```c
 location /url/ {
@@ -97,7 +97,7 @@ openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/ngi
 openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx.key -out /etc/ssl/certs/nginx.crt -batch
 ```
 
-#### site.conf
+#### mysite.local.conf
 ```c
 server {
    listen 80 default_server;
