@@ -114,6 +114,18 @@ server {
 }
 ```
 
+
+### Reverse Proxy 
+* Caching Content(reduces load on main server)
+* SSL Termination and Logging
+* Compress Data (save network bandwidth)
+* Only 1 backend server
+
+### Load Balancer
+* Offers same capabilities as Reverse Proxy but instead of only connecting to one server on backend, Load Balancer connects to multiple servers
+* Enable session persistance ( when client need the same server to accept and respond to all of their requests)
+
+
 ### Compare to Apache
 | Apache   |      Nginx      | 
 |----------|:-------------:|
