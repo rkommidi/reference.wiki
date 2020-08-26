@@ -1,2 +1,93 @@
+### Directory Structure
 
-.
+```sh
+/etc/nginx
+/etc/nginx/nginx.conf
+/etc/nginx/conf.d/*.conf
+/etc/nginx/site-available/*
+/etc/nginx/site-enabled/*
+
+/var/log/nginx/access*log
+/var/log/nginx/error*log
+
+/var/www/html
+```
+
+### nginx CLI
+```sh
+systemctl status nginx
+systemctl start nginx
+systemctl stop nginx
+systemctl is-active nginx
+systemctl reload nginx
+nginx -t
+```
+
+### nginx.conf
+```c
+User www-data;
+...
+http {
+   #Basic settings...
+}
+...
+
+access_log /var/log/nginx/access.log
+error_log /var/log/nginx/error.log
+...
+include /etc/nginx/conf.d/*.conf
+include /etc/nginx/sites-enabled/*;
+```
+
+#### Virtual Host conf
+```c
+vim /etc/nginx/conf.d/mysite.local.conf
+
+server {
+   listen 80;
+   root /var/www/mysite.local;
+}
+```
+### Configuration Check
+```sh
+nginx -t
+nginx -T
+```
+
+### Password Authentication
+```sh
+apt install apache2-utils -y
+htpasswd -c /etc/nginx/passwords admin
+htpasswd /etc/nginx/passwords user1
+htpasswd /etc/nginx/passwords user2
+htpasswd -D /etc/nginx/passwords user2    # To delete
+chown www-data /etc/nginx/passwords
+chmod 600 /etc/nginx/passwords
+```
+#### site.conf
+
+```c
+location /url/ {
+   auth_basic "Authentication is required...";
+   auth_basic_user_file /etc/nginx/passwords;
+
+   # only allow IPs from the same network the server is on
+   allow 192.168.0.0/24;
+   allow 10.0.0.0/8;
+   deny all;
+
+   location ~ \.php$ {
+       include snippets/fastcgi-php.conf;
+       fastcgi_pass unix:/var/run/php/php7.2-fpm.sock;
+       fastcgi_intercept_errors on;
+   }
+}
+```
+
+
+### SSL Certificate
+```sh
+openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx.key -out /etc/ssl/certs/nginx.crt
+openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx.key -out /etc/ssl/certs/nginx.crt -batch
+```
+
