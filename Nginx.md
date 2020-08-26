@@ -1,3 +1,9 @@
+### Why Nginx
+* Efficient
+* Consistent performance under heavy load
+* Easier to configure
+* Popularity is growing
+
 ### Directory Structure
 
 ```sh
