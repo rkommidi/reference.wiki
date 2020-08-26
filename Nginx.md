@@ -148,10 +148,28 @@ server {
 | IP Hash |  ip_has | session persistance. Connection is made based on the client IP address |
 | (All) | weight | upsteam server with higher weight is favoured |
 
-##### conf.d/myroundrobin.conf
+##### conf.d/myloadbalance.conf
 ```c
 upstream roundrobin {
   server upstream_server_name1:7001;
+  server upstream_server_name2:7001;
+  server upstream_server_name3:7001;
+}
+
+upstream leastconn {
+  least_conn;
+  server upstream_server_name1:7001;
+  server upstream_server_name2:7001;
+  server upstream_server_name3:7001;
+}
+upstream iphash {
+  ip_hash;
+  server upstream_server_name1:7001;
+  server upstream_server_name2:7001;
+  server upstream_server_name3:7001;
+}
+upstream weighted {
+  server upstream_server_name1:7001 weight=2;
   server upstream_server_name2:7001;
   server upstream_server_name3:7001;
 }
@@ -160,6 +178,15 @@ server {
   listen 80;
   location /roundrobin {
     proxy_pass http://roundrobin/;
+  }
+  location /leastconn {
+    proxy_pass http://leastconn/;
+  }
+  location /iphash {
+    proxy_pass http://iphash/;
+  }
+  location /weighted {
+    proxy_pass http://weighted/;
   }
 }
 ```
