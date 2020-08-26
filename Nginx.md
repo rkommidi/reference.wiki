@@ -91,3 +91,11 @@ openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/ngi
 openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx.key -out /etc/ssl/certs/nginx.crt -batch
 ```
 
+### Compare to Apache
+| Apache   |      Nginx      | 
+|----------|:-------------:|
+| Configuration: XML Syntax|  Configuration: C-like syntax | 
+| Distributed .htaccess files |    Centralized location blocks  | 
+| Dynamic content is natively processed with modules| Dynamic content requires external processing|
+| Static content is less efficient | Static content is more efficient |
+| Caching and load balancing capabilities with modules | Native caching and load balancing capabilities | 
