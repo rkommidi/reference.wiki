@@ -19,7 +19,7 @@
 /var/www/html
 ```
 
-### nginx CLI
+### CLI
 ```sh
 systemctl status nginx
 systemctl start nginx
@@ -95,6 +95,23 @@ location /url/ {
 ```sh
 openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx.key -out /etc/ssl/certs/nginx.crt
 openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx.key -out /etc/ssl/certs/nginx.crt -batch
+```
+
+#### site.conf
+```c
+server {
+   listen 80 default_server;
+   return 301 https://$server_addr$request_uri;
+}
+
+server {
+   listen 443 ssl default_server;
+   ssl_certificate /etc/ssl/certs/nginx.crt
+   ssl_certificate_key /etc/ssl/private/nginx.key
+
+   root /var/www/mysite.local
+   ...
+}
 ```
 
 ### Compare to Apache
