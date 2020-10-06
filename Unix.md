@@ -34,6 +34,7 @@ ifconfig
 netstat -nap 
 /sbin/lspci | grep Solarflare 
 netstat -io | grep bond0 
+sudo iptables -L -n    # firewall rules
 ```
 
 ### Storage Info 
