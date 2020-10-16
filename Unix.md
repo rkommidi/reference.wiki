@@ -34,6 +34,9 @@ free -h
 cat /proc/meminfo 
 cat /proc/meminfo | grep Swap 
 cat /proc/meminfo | grep MemTotal
+grep -e VmSize -e VmRSS /proc/PID/status   # Check Memory Leak ( RSS - Resident Set Size )
+swapon -s, swapoff -a # Enable/Disable devices and files for paging and swapping
+htop
 ```
 
 ### Network Info 
