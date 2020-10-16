@@ -19,7 +19,6 @@ sar -u 5 2   # utilization
 more /proc/cpuinfo
 lshw
 lscpu
-nice -n     # n ranges from -20 to +19 (-20 most priority). e.g nice --20 <command>
 
 ```
 
@@ -78,6 +77,7 @@ lscpu | grep -i Hyper
 ### Performance
 ```sh
 time
+nice -n     # n ranges from -20 to +19 (-20 most priority). e.g nice --20 <command>
 strace -c -o /tmp/s.out ./somescript.sh. 
 
 /proc          # Files contents are generated dynamically by executing kernel functions
