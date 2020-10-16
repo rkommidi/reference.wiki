@@ -59,6 +59,16 @@ lsof -i :<PORT_NUM>
 dmesg | grep -i Hyper 
 lscpu | grep -i Hyper 
 ```
+### Performance
+```sh
+time
+strace -c -o /tmp/s.out ./somescript.sh. 
+
+/proc          # Files contents are generated dynamically by executing kernel functions
+ulimit -a      # Resource limits for process
+sysctl -a      # To list kernel settings ( /proc/sys )
+
+```
 
 ### List of Ports Used 
 ```sh
