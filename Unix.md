@@ -19,6 +19,8 @@ sar -u 5 2   # utilization
 more /proc/cpuinfo
 lshw
 lscpu
+nice -n     # n ranges from -20 to +19 (-20 most priority). e.g nice --20 <command>
+
 ```
 
 
@@ -62,7 +64,7 @@ lsof
 lsof | grep <PID> 
 lsof -i :<PORT_NUM>
 ```
-##Package
+### Package
 ```sh
 rpm -qa                  # List all packages installed
 rpm -qf $(which lscpu)   # List package having binary is associated with
